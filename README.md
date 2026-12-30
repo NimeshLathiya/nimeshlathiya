@@ -1,4 +1,9 @@
-<p><a href="https://nimeshlathiya.vercel.app/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/NimeshLathiya/nimeshlathiya/910e3ccbf7fb1810b1f44dcb377275a8a89d861a/assets/readme-real/hero-mobile.svg"><img src="https://raw.githubusercontent.com/NimeshLathiya/nimeshlathiya/910e3ccbf7fb1810b1f44dcb377275a8a89d861a/assets/readme-real/hero.svg" width="100%" alt="Nimesh Lathiya. I build websites people enjoy using. React and Next.js front-end developer in Rajkot, India."></picture></a></p>
+<p>
+  <a href="https://nimeshlathiya.vercel.app/"><picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/NimeshLathiya/nimeshlathiya/main/assets/readme-modern/header-mobile.webp">
+    <img src="assets/readme-modern/header.webp" width="100%" alt="Nimesh Lathiya. Websites that work as hard as you do. React and Next.js websites, smooth animation and AI automation. Available for new projects.">
+  </picture></a>
+</p>
 
 <p align="center">
   <a href="https://nimeshlathiya.vercel.app/"><img src="assets/readme-real/btn-work.webp" width="178" height="52" alt="See my work"></a>
