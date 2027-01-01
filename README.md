@@ -22,6 +22,8 @@ Hi, I'm **Nimesh Lathiya**, a front-end developer in Rajkot, India. I build fast
 
 <p><a href="https://www.bluepeakcapital.in/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/NimeshLathiya/nimeshlathiya/main/assets/readme-real/work-bluepeak-capital-mobile.svg"><img src="assets/readme-real/work-bluepeak-capital.svg" width="100%" alt="Bluepeak Capital: marketing and enrolment site for a trading education firm in Gujarat. Built with Next.js and React. Visit the live site."></picture></a></p>
 
+<p><a href="https://passport-contest.vercel.app/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/NimeshLathiya/nimeshlathiya/main/assets/readme-real/work-passport-contest-mobile.svg"><img src="assets/readme-real/work-passport-contest.svg" width="100%" alt="Passport Contest: live dashboard for a company's staff contest, with an animated ranking reveal. Built with Next.js, TypeScript and GSAP. Visit the live site (sign-in needed)."></picture></a></p>
+
 ## Smaller builds
 
 <p align="center">
